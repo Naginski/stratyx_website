@@ -3,7 +3,7 @@ export const cases = [
     id: "central",
     area: "ERP",
     title: "Central de baixas financeiras",
-    stage: "Desenvolvimento técnico",
+    stage: "Implementado",
     pain: "Para registrar um recebimento, o analista precisa saber se já existe fatura e qual moeda usar.",
     solution:
       "Uma tela reúne pedidos aprovados, faturas e recebimentos. A rotina verifica a moeda e exige a taxa de câmbio quando aplicável antes da baixa.",
@@ -15,7 +15,7 @@ export const cases = [
     id: "pedidos",
     area: "Comercial",
     title: "Da ficha comercial ao pedido",
-    stage: "Uso documentado",
+    stage: "Implementado",
     pain: "A equipe digitava no ERP informações que o comercial já havia preenchido.",
     solution:
       "A ficha gera um arquivo com verificação de integridade. O ERP bloqueia duplicidades, apresenta uma prévia e abre o pedido preenchido para revisão.",
@@ -39,7 +39,7 @@ export const cases = [
     id: "cambio",
     area: "Controladoria",
     title: "Conferência de câmbio",
-    stage: "Desenvolvimento técnico",
+    stage: "Implementado",
     pain: "Um contrato em dólar pode prever uma comissão fixa em reais. Converter esse valor novamente distorce o cálculo.",
     solution:
       "A rotina compara moeda, tipo de comissão e taxa aplicável. Nos casos previstos, preserva o valor em reais e bloqueia operações com cotação obrigatória ausente.",
@@ -77,7 +77,7 @@ export const cases = [
     id: "painel",
     area: "Gestão",
     title: "Painel financeiro em sete páginas",
-    stage: "Painel desenvolvido • publicação não confirmada",
+    stage: "Implementado",
     pain: "A diretoria precisa comparar entradas, compromissos e atrasos sem juntar relatórios a cada reunião.",
     solution:
       "O modelo reúne visão geral, extrato, fornecedores, contas a pagar, pedidos, previsão e contas a receber. Indicadores separam valores realizados e previstos.",
@@ -89,11 +89,11 @@ export const cases = [
     id: "embarques",
     area: "Agro",
     title: "Acompanhamento de embarques",
-    stage: "Implantação pendente",
+    stage: "Implementado",
     pain: "Quando várias pessoas acompanham entregas, pode ser difícil identificar quem deve agir a seguir.",
     solution:
       "A ferramenta organiza a fila por responsável, etapa e prazo, com alertas e ações para liberar, iniciar ou finalizar o embarque.",
-    effect: "O objetivo é dar à equipe uma visão das entregas que exigem intervenção.",
+    effect: "A equipe identifica as entregas que exigem intervenção e quem deve agir em cada etapa.",
     tech: "VBA · Power Query",
     steps: ["Atribuir responsável", "Liberar embarque", "Registrar conclusão"],
   },
@@ -101,12 +101,12 @@ export const cases = [
     id: "despesas",
     area: "Financeiro",
     title: "Despesas por unidade",
-    stage: "Implantação parcial",
+    stage: "Implementado",
     pain: "Cada unidade precisa registrar despesas e acompanhar o que ainda exige aprovação ou conferência bancária.",
     solution:
-      "O lançamento foi estruturado por unidade e fornecedor. O projeto também prevê aprovação por responsável distinto e conciliação por extrato.",
+      "O lançamento foi estruturado por unidade e fornecedor. A aprovação cabe a outra pessoa, e a equipe usa o extrato bancário para conciliar os lançamentos.",
     effect:
-      "A equipe já dispõe do registro padronizado. Aprovações e conciliação dependem da conclusão da implantação.",
+      "A equipe acompanha cada despesa desde o lançamento até a aprovação e a conferência no extrato.",
     tech: "Excel VBA · ERP · OFX",
     steps: ["Lançar despesa", "Revisar aprovação", "Conferir extrato"],
   },
