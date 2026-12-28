@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { CONSULTING_URL } from "@/lib/contact";
 
 /**
- * Botões flutuantes em vidro líquido: barra "Agendar Consultoria de IA" (celular) + WhatsApp.
+ * Botões flutuantes em vidro líquido: barra "Agendar diagnóstico" (celular) + WhatsApp.
  * Aparecem depois do hero e somem ao chegar na chamada final/rodapé, que já têm os próprios botões.
  */
 export function FloatingCTA() {
@@ -37,7 +37,7 @@ export function FloatingCTA() {
           rel="noopener noreferrer"
           className="liquid-glass flex h-14 flex-1 items-center justify-center gap-2 rounded-full px-6 text-[0.975rem] font-semibold tracking-tight transition-transform hover:scale-[1.02] active:scale-[0.98] md:flex-none md:px-8"
         >
-          Agendar Consultoria de IA
+          Agendar diagnóstico
           <svg
             width="16"
             height="16"
