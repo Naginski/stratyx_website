@@ -5,11 +5,11 @@ export function CTA() {
     <section className="section relative overflow-hidden border-t border-border">
       <div className="wrap relative text-center">
         <h2 className="reveal mx-auto max-w-4xl text-4xl md:text-6xl">
-          Soluções de IA <span className="accent">para o momento</span> da sua empresa.
+          Soluções <span className="accent">para o momento</span> da sua empresa.
         </h2>
         <p className="reveal reveal-delay-1 mx-auto mt-6 max-w-xl text-lg text-muted-foreground">
-          Comece por uma conversa. Em uma consultoria individual, mostramos onde a inteligência
-          artificial gera mais retorno na sua operação.
+          Comece por uma conversa. Em uma consultoria individual, mostramos como simplificar uma
+          rotina da sua operação.
         </p>
         <div className="reveal reveal-delay-2 mt-10">
           <a
@@ -18,7 +18,7 @@ export function CTA() {
             rel="noopener noreferrer"
             className="btn btn-primary group !px-9 !py-5 text-lg"
           >
-            Agendar Consultoria de IA
+            Agendar diagnóstico
             <svg
               width="20"
               height="20"

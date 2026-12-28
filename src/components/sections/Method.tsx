@@ -4,7 +4,7 @@ const aiNative = ["Dados", "Inteligência", "Decisão", "Execução"];
 const steps = [
   {
     title: "Diagnóstico",
-    desc: "Entendemos a operação e escolhemos os processos onde a IA gera mais retorno.",
+    desc: "Entendemos a operação e escolhemos os processos com mais retrabalho.",
   },
   {
     title: "Redesenho",
@@ -78,7 +78,7 @@ export function Method() {
             </p>
             <p>
               Por isso cada projeto começa por uma conversa individual. Primeiro entendemos como a
-              sua empresa funciona. Depois decidimos o que a IA deve fazer.
+              sua empresa funciona. Depois decidimos quais etapas automatizar.
             </p>
           </div>
         </div>
@@ -98,7 +98,7 @@ export function Method() {
           </div>
           <div className="reveal reveal-delay-1 rounded-3xl border border-cyan/30 bg-gradient-to-b from-cyan/[0.07] to-transparent p-8 md:p-10">
             <p className="text-sm font-semibold uppercase tracking-widest text-cyan">
-              Empresa orientada por IA
+              Operação integrada
             </p>
             <p className="mt-2 text-muted-foreground">
               Os dados viram decisão e a decisão vira ação — sem gargalo.
@@ -109,10 +109,8 @@ export function Method() {
           </div>
         </div>
         <p className="reveal mt-8 text-center text-muted-foreground">
-          A IA assume o trabalho repetitivo.{" "}
-          <span className="text-foreground">
-            Sua equipe, enxuta, passa a comandar a operação inteira.
-          </span>
+          O sistema executa as regras.{" "}
+          <span className="text-foreground">Sua equipe decide como tratar as exceções.</span>
         </p>
 
         {/* Etapas */}
