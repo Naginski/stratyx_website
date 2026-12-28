@@ -7,12 +7,16 @@ import {
 
 const faqs = [
   {
-    q: "A STRATYX é um curso?",
-    a: "Não. Somos uma empresa de implementação de inteligência artificial. Colocamos sistemas de IA para funcionar dentro da sua operação. O treinamento de equipes é parte do trabalho, não o produto principal.",
+    q: "É possível criar uma tela no meu ERP?",
+    a: "Depende da versão, das permissões e dos recursos de personalização do fornecedor. Avaliamos essas condições antes de propor uma tela interna ou uma integração externa.",
   },
   {
-    q: "Vou precisar de menos funcionários?",
-    a: "Na maioria dos processos, sim. A IA assume as tarefas repetitivas — atender, digitar, copiar dados, montar relatórios — e uma pessoa passa a controlar o que antes exigia uma equipe inteira. Você decide se reduz custos ou se realoca o time para atividades que fazem a empresa crescer.",
+    q: "Posso contratar apenas um projeto?",
+    a: "Sim. Você pode contratar uma entrega específica, com escopo definido e sem mensalidade obrigatória.",
+  },
+  {
+    q: "Toda solução usa inteligência artificial?",
+    a: "Não. Para validações de moeda e cálculos financeiros usamos regras explícitas. A IA pode apoiar tarefas como classificar documentos.",
   },
   {
     q: "Preciso saber programar ou ter um time de tecnologia?",

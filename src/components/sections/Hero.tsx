@@ -3,7 +3,7 @@ import { CONSULTING_URL } from "@/lib/contact";
 
 const offers = [
   "Sistemas de IA prontos para uso",
-  "Equipes enxutas",
+  "Telas personalizadas de ERP",
   "Processos mais ágeis",
   "Implementação acompanhada",
   "Treinamento de equipes em IA",
@@ -13,7 +13,7 @@ const offers = [
   "Dashboards inteligentes",
 ];
 
-const headline = ["Sistemas", "de", "inteligência", "artificial"];
+const headline = ["Inteligência,", "automação", "e", "tecnologia"];
 const headlineAccent = ["para", "empresas."];
 
 function Word({ children, index, accent }: { children: string; index: number; accent?: boolean }) {
@@ -35,7 +35,7 @@ export function Hero() {
       <div className="grid-lines absolute inset-0" />
 
       <div className="wrap relative">
-        <span className="eyebrow reveal">Inteligência artificial aplicada</span>
+        <span className="eyebrow reveal">STRATYX • Soluções empresariais</span>
         <h1 className="mt-6 max-w-4xl text-[2.6rem] sm:text-6xl md:text-7xl">
           {headline.map((w, i) => (
             <Word key={w} index={i}>
@@ -49,11 +49,11 @@ export function Hero() {
           ))}
         </h1>
         <p className="reveal reveal-delay-2 mt-8 max-w-2xl text-lg text-muted-foreground md:text-xl">
-          Chegamos na sua empresa e transformamos processos lentos e manuais em fluxos fluidos,
-          rápidos e ágeis. O que antes exigia vários funcionários, uma pessoa passa a controlar.
+          Personalizamos seu ERP, conectamos sistemas e criamos painéis e agentes de IA para que sua
+          equipe passe menos tempo copiando dados e mais tempo resolvendo pendências.
         </p>
         <p className="reveal reveal-delay-2 mt-4 text-lg font-semibold text-foreground md:text-xl">
-          Multiplique a capacidade da sua empresa. Não o tamanho dela.
+          Transformando dados em decisões.
         </p>
         <div className="reveal reveal-delay-3 mt-10 flex flex-col gap-3 sm:flex-row">
           <a
@@ -62,7 +62,7 @@ export function Hero() {
             rel="noopener noreferrer"
             className="btn btn-primary group"
           >
-            Agendar Consultoria de IA
+            Agendar diagnóstico
             <svg
               width="18"
               height="18"
@@ -75,8 +75,8 @@ export function Hero() {
               <path strokeLinecap="round" d="M5 12h14M13 5l7 7-7 7" />
             </svg>
           </a>
-          <a href="#sistemas" className="btn btn-ghost">
-            Ver sistemas
+          <a href="#erp" className="btn btn-ghost">
+            Testar tela de ERP
           </a>
         </div>
       </div>

@@ -3,10 +3,10 @@ import { whatsappUrl } from "@/lib/contact";
 const plans = [
   {
     name: "Essencial",
-    audience: "Para dar o primeiro passo com IA",
+    audience: "Para automatizar a primeira rotina",
     users: "Até 3 acessos",
     features: [
-      "Sistemas de IA prontos para 1 área",
+      "Planilhas e automações para 1 área",
       "Setup e configuração inicial",
       "Treinamento de uso para a equipe",
       "Suporte por WhatsApp",
@@ -14,11 +14,11 @@ const plans = [
   },
   {
     name: "Tração",
-    audience: "Para escalar a operação com IA",
+    audience: "Para conectar departamentos",
     users: "Até 12 acessos",
     highlight: true,
     features: [
-      "Sistemas de IA para até 3 áreas",
+      "Automações e IA para até 3 áreas",
       "Implementação acompanhada semanal",
       "Integrações com ERP, CRM e planilhas",
       "Dashboard executivo",
@@ -30,7 +30,7 @@ const plans = [
     audience: "Para transformar a empresa inteira",
     users: "Acessos ilimitados",
     features: [
-      "Sistemas de IA para todas as áreas",
+      "Personalização de ERP e engenharia de dados",
       "Sistemas e agentes sob medida",
       "Treinamento in company",
       "Especialista dedicado",
@@ -49,8 +49,8 @@ export function Plans() {
             Escolha o ritmo <span className="accent">da sua transformação.</span>
           </h2>
           <p className="reveal reveal-delay-2 mt-6 text-lg text-muted-foreground">
-            Todo plano começa com uma Consultoria de IA gratuita. O investimento é definido de
-            acordo com o escopo.
+            Todo plano começa com um diagnóstico gratuito. O investimento é definido de acordo com o
+            escopo.
           </p>
         </div>
 
@@ -102,6 +102,18 @@ export function Plans() {
             </article>
           ))}
         </div>
+        <article className="mt-6 flex flex-wrap items-center justify-between gap-6 rounded-3xl border border-cyan/30 bg-surface p-8">
+          <div className="max-w-xl">
+            <h3 className="text-2xl">Projeto sob medida</h3>
+            <p className="mt-3 text-muted-foreground">
+              Contrate uma tela de ERP, integração ou painel sem assinatura mensal. Definimos
+              escopo, critérios de aceite, prazo e investimento na proposta.
+            </p>
+          </div>
+          <a href={whatsappUrl("Olá! Quero orçar um projeto pontual.")} className="btn btn-primary">
+            Solicitar orçamento
+          </a>
+        </article>
       </div>
     </section>
   );

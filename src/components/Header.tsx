@@ -3,10 +3,12 @@ import { Logo } from "@/components/Logo";
 import { CONSULTING_URL } from "@/lib/contact";
 
 const nav = [
-  { href: "#equipe", label: "Operação" },
-  { href: "#sistemas", label: "Sistemas" },
+  { href: "#equipe", label: "Sobre" },
+  { href: "#erp", label: "ERP" },
+  { href: "#cases", label: "Cases" },
+  { href: "#sistemas", label: "Soluções" },
   { href: "#metodo", label: "Método" },
-  { href: "#programas", label: "Programas" },
+  { href: "#programas", label: "Serviços" },
   { href: "#planos", label: "Planos" },
   { href: "#faq", label: "FAQ" },
 ];
@@ -34,7 +36,7 @@ export function Header() {
         <a href="#top" aria-label="STRATYX — início">
           <Logo />
         </a>
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav className="hidden items-center gap-4 lg:flex">
           {nav.map((n) => (
             <a
               key={n.href}
@@ -50,7 +52,7 @@ export function Header() {
             rel="noopener noreferrer"
             className="btn btn-primary !px-5 !py-2.5 text-sm"
           >
-            Agendar Consultoria de IA
+            Agendar diagnóstico
           </a>
         </nav>
         <button
@@ -75,7 +77,7 @@ export function Header() {
         </button>
       </div>
       {open && (
-        <nav className="wrap flex flex-col pb-6 lg:hidden">
+        <nav className="wrap flex max-h-[78svh] overflow-auto flex-col pb-6 lg:hidden">
           {nav.map((n) => (
             <a
               key={n.href}
@@ -92,7 +94,7 @@ export function Header() {
             rel="noopener noreferrer"
             className="btn btn-primary mt-6"
           >
-            Agendar Consultoria de IA
+            Agendar diagnóstico
           </a>
         </nav>
       )}

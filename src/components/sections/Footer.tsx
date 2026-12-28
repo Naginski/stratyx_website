@@ -3,14 +3,16 @@ import { CONSULTING_URL, EMAIL } from "@/lib/contact";
 
 const links = {
   Plataforma: [
-    { href: "#sistemas", label: "Sistemas" },
-    { href: "#programas", label: "Programas" },
+    { href: "#erp", label: "ERP" },
+    { href: "#cases", label: "Cases" },
+    { href: "#sistemas", label: "Soluções" },
+    { href: "#programas", label: "Serviços" },
     { href: "#planos", label: "Planos" },
     { href: "#faq", label: "Perguntas frequentes" },
   ],
   Redes: [
     { href: "https://br.linkedin.com/company/thestratyx", label: "LinkedIn" },
-    { href: "https://www.instagram.com/stra.tyx", label: "Instagram" },
+    { href: "https://www.instagram.com/stratyxbr", label: "Instagram" },
   ],
 };
 
@@ -22,7 +24,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-1">
             <Logo />
             <p className="mt-5 max-w-xs text-muted-foreground">
-              Sistemas de inteligência artificial para empresas.
+              ERP, automação, dados e inteligência artificial.
             </p>
           </div>
 
@@ -73,8 +75,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 border-t border-border pt-8 text-sm text-muted-foreground">
+        <div className="mt-16 flex flex-col gap-2 border-t border-border pt-8 text-sm text-muted-foreground md:flex-row md:justify-between">
           <p>© {new Date().getFullYear()} STRATYX · Transformando dados em decisões.</p>
+          <p>CNPJ 64.066.292/0001-48</p>
         </div>
       </div>
     </footer>

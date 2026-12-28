@@ -4,7 +4,7 @@ const programs = [
   {
     tag: "Implementação",
     title: "Implementação acompanhada",
-    desc: "Nosso time coloca os sistemas de IA para rodar dentro da sua operação, lado a lado com a sua equipe, até virarem rotina.",
+    desc: "Nosso time coloca os sistemas para rodar dentro da sua operação, lado a lado com a sua equipe, até virarem rotina.",
     items: [
       "Mapeamento dos processos",
       "Configuração dos sistemas",
@@ -26,7 +26,7 @@ const programs = [
   {
     tag: "Sob medida",
     title: "Sistemas sob medida",
-    desc: "Quando o pronto não serve, construímos. Agentes, automações e painéis desenhados para o seu processo específico.",
+    desc: "Criamos telas de ERP, integrações, automações e painéis para o seu processo.",
     items: [
       "Agentes de IA personalizados",
       "Automações com n8n e APIs",
@@ -71,9 +71,9 @@ export function Programs() {
     <section id="programas" className="section border-t border-border">
       <div className="wrap">
         <div className="max-w-3xl">
-          <span className="eyebrow reveal">Programas</span>
+          <span className="eyebrow reveal">Serviços</span>
           <h2 className="reveal reveal-delay-1 mt-5 text-4xl md:text-5xl">
-            Não entregamos ferramentas. <span className="accent">Entregamos capacidade.</span>
+            Da ideia à <span className="accent">implantação.</span>
           </h2>
           <p className="reveal reveal-delay-2 mt-6 text-lg text-muted-foreground">
             Três frentes que se combinam conforme o momento da sua empresa.
@@ -145,7 +145,7 @@ export function Programs() {
             rel="noopener noreferrer"
             className="btn btn-primary"
           >
-            Montar o programa ideal para mim
+            Conversar sobre meu projeto
           </a>
         </div>
       </div>

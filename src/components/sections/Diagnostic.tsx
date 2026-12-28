@@ -57,7 +57,7 @@ export function Diagnostic() {
             rel="noopener noreferrer"
             className="btn btn-primary mt-8 w-full"
           >
-            Agendar Consultoria de IA
+            Agendar diagnóstico
           </a>
         </div>
       </div>

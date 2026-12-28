@@ -5,6 +5,42 @@ type System = { name: string; desc: string };
 
 const areas: { id: string; label: string; systems: System[] }[] = [
   {
+    id: "erp",
+    label: "ERP e Sistemas",
+    systems: [
+      {
+        name: "Telas personalizadas",
+        desc: "Consulte pedidos, confira pendências e registre ações na mesma tela do ERP.",
+      },
+      {
+        name: "Integração entre sistemas",
+        desc: "Leve dados de vendas ao financeiro com validação de cadastros e controle de duplicidades.",
+      },
+      {
+        name: "Processamento em lote",
+        desc: "Selecione lançamentos, confira totais e separe exceções antes de confirmar o lote.",
+      },
+    ],
+  },
+  {
+    id: "ia",
+    label: "Inteligência artificial",
+    systems: [
+      {
+        name: "Agentes de IA",
+        desc: "Classifique solicitações e direcione exceções para a equipe.",
+      },
+      {
+        name: "Assistentes internos",
+        desc: "Consulte procedimentos e encontre a fonte de cada orientação.",
+      },
+      {
+        name: "Análise documental",
+        desc: "Extraia campos de documentos e destaque divergências para revisão.",
+      },
+    ],
+  },
+  {
     id: "operacoes",
     label: "Operações",
     systems: [
@@ -24,7 +60,7 @@ const areas: { id: string; label: string; systems: System[] }[] = [
   },
   {
     id: "gestao",
-    label: "Gestão",
+    label: "BI e Dados",
     systems: [
       {
         name: "Dashboard executivo",
@@ -135,17 +171,11 @@ const areas: { id: string; label: string; systems: System[] }[] = [
     label: "Agro",
     systems: [
       {
-        name: "Gestão de safra",
-        desc: "Produtividade por talhão, custo por saca e comparativo entre safras em um só painel.",
+        name: "Contratos comerciais",
+        desc: "Converta fichas comerciais em pedidos com revisão antes de salvar.",
       },
-      {
-        name: "IA preditiva no campo",
-        desc: "Previsão de produtividade e alertas de pragas a partir de clima, satélite e histórico.",
-      },
-      {
-        name: "Comercialização e hedge",
-        desc: "Acompanha preços, posição vendida e exposição cambial com simulação de cenários.",
-      },
+      { name: "Embarques", desc: "Organize prazos de entrega e responsáveis por etapa." },
+      { name: "Câmbio e comissões", desc: "Confira taxas, moedas e comissões por operação." },
     ],
   },
 ];
@@ -160,14 +190,12 @@ export function Systems() {
     <section id="sistemas" className="section border-t border-border">
       <div className="wrap">
         <div className="max-w-3xl">
-          <span className="eyebrow reveal">Sistemas</span>
+          <span className="eyebrow reveal">Soluções</span>
           <h2 className="reveal reveal-delay-1 mt-5 text-4xl md:text-5xl">
-            Uma infraestrutura completa de IA <span className="accent">para cada área</span> da sua
-            empresa.
+            Soluções <span className="accent">para cada área</span> da sua empresa.
           </h2>
           <p className="reveal reveal-delay-2 mt-6 text-lg text-muted-foreground">
-            Sistemas prontos, adaptados ao seu processo. Escolha uma área para ver o que já pode
-            estar funcionando na sua operação.
+            Escolha uma área e veja exemplos de projetos que podemos adaptar à sua rotina.
           </p>
         </div>
       </div>
@@ -224,7 +252,7 @@ export function Systems() {
               className="group flex flex-col rounded-3xl border border-border bg-surface p-8 transition-colors hover:border-cyan/40"
             >
               <span className="text-xs font-semibold uppercase tracking-widest text-cyan">
-                {area.label} · IA
+                {area.label}
               </span>
               <h3 className="mt-4 text-2xl">{s.name}</h3>
               <p className="mt-3 text-[0.95rem] text-muted-foreground">{s.desc}</p>
@@ -233,12 +261,12 @@ export function Systems() {
         </div>
 
         <p className="mt-8 text-muted-foreground">
-          Não encontrou o que precisa?{" "}
+          Quer ver como funciona?{" "}
           <a
-            href="#programas"
+            href={active === "erp" ? "#erp" : "#programas"}
             className="font-semibold text-foreground underline decoration-cyan underline-offset-4"
           >
-            Desenvolvemos sob medida.
+            {active === "erp" ? "Experimente a tela de ERP." : "Conheça os serviços."}
           </a>
         </p>
       </div>
