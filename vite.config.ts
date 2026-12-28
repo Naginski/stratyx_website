@@ -1,4 +1,5 @@
 import { defineConfig, type Plugin } from "vite";
+import { cases } from "./src/lib/cases";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import path from "path";
@@ -17,6 +18,14 @@ function spaFallback(): Plugin {
       const notFound = path.join(out, "404.html");
       if (fs.existsSync(index)) {
         fs.copyFileSync(index, notFound);
+
+        // Serve direct case links even when the host has no SPA rewrite rule.
+        for (const { id } of cases) {
+          if (!/^[a-z0-9-]+$/.test(id)) throw new Error("Invalid case slug");
+          const folder = path.join(out, "cases", id);
+          fs.mkdirSync(folder, { recursive: true });
+          fs.copyFileSync(index, path.join(folder, "index.html"));
+        }
       }
     },
   };
@@ -43,3 +52,4 @@ export default defineConfig(({ mode }) => ({
     sourcemap: false,
   },
 }));
+
