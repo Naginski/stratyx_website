@@ -1,4 +1,5 @@
 import { Routes, Route, Link } from "react-router-dom";
+import { Detail } from "@/components/sections/Results";
 import Index from "@/pages/Index";
 
 function NotFound() {
@@ -27,6 +28,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Index />} />
+      <Route path="/cases/:id" element={<Detail />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );
