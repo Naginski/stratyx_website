@@ -1,10 +1,11 @@
+import { ERP } from "@/components/sections/ERP";
 import { Helmet } from "react-helmet-async";
 import { useReveal } from "@/hooks/useReveal";
 import { Header } from "@/components/Header";
 import { FloatingCTA } from "@/components/FloatingCTA";
 import { OrbBackground } from "@/components/OrbBackground";
 import { Hero } from "@/components/sections/Hero";
-import { Diagnostic } from "@/components/sections/Diagnostic";
+
 import { Team } from "@/components/sections/Team";
 import { Method } from "@/components/sections/Method";
 import { Systems } from "@/components/sections/Systems";
@@ -20,18 +21,18 @@ export default function Index() {
   return (
     <>
       <Helmet>
-        <title>STRATYX — Sistemas de inteligência artificial para empresas</title>
+        <title>STRATYX — ERP, automação, dados e inteligência artificial</title>
         <meta
           name="description"
-          content="Sistemas de IA que tornam seus processos mais fluidos, rápidos e ágeis. O que antes exigia vários funcionários, uma pessoa passa a controlar."
+          content="Personalizamos telas de ERP, conectamos sistemas e criamos painéis e automações. Experimente uma central de baixas e conheça os projetos técnicos da STRATYX."
         />
         <meta
           property="og:title"
-          content="STRATYX — Sistemas de inteligência artificial para empresas"
+          content="STRATYX — ERP, automação, dados e inteligência artificial"
         />
         <meta
           property="og:description"
-          content="Sistemas de IA para vendas, atendimento, financeiro, marketing, RH, operações e agro. Agende uma Consultoria de IA."
+          content="Personalizamos telas de ERP, conectamos sistemas e criamos painéis e automações. Experimente uma central de baixas e conheça os projetos técnicos da STRATYX."
         />
         <meta property="og:type" content="website" />
       </Helmet>
@@ -39,12 +40,12 @@ export default function Index() {
       <Header />
       <main>
         <Hero />
-        <Diagnostic />
+        <ERP />
+        <Systems />
         <Team />
         <Method />
-        <Systems />
-        <Programs />
         <Results />
+        <Programs />
         <Plans />
         <FAQ />
         <CTA />
