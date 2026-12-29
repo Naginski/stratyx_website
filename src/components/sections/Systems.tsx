@@ -3,6 +3,40 @@ import { Marquee } from "@/components/Marquee";
 
 type System = { name: string; desc: string };
 
+const services = [
+  [
+    "Inteligência artificial",
+    "Agentes para atendimento e triagem documental, com revisão humana nas decisões sensíveis."
+  ],
+  [
+    "Automação de processos",
+    "Coletas agendadas, processamento de arquivos e integração de tarefas entre departamentos."
+  ],
+  [
+    "Desenvolvimento web",
+    "Portais corporativos com perfis de acesso, histórico de alterações e telas por função."
+  ],
+  [
+    "Personalização de ERP",
+    "Telas internas, processamento em lote e validações para evitar cadastros duplicados."
+  ],
+  [
+    "Dados e Business Intelligence",
+    "Bases centralizadas, indicadores gerenciais e painéis para investigar a origem de cada número."
+  ],
+  [
+    "Mercado e agronegócio",
+    "Preços, clima, embarques e calendário de divulgações em um painel de acompanhamento."
+  ],
+  [
+    "Infraestrutura e gestão de TI",
+    "Inventário de ativos, diagnóstico dos equipamentos e acompanhamento de garantias."
+  ],
+  [
+    "Consultoria e transformação digital",
+    "Mapeamento de tarefas, seleção de prioridades e acompanhamento dos resultados da implantação."
+  ]
+];
 const areas: { id: string; label: string; systems: System[] }[] = [
   {
     id: "erp",
@@ -200,7 +234,8 @@ export function Systems() {
         </div>
       </div>
 
-      <div className="reveal mt-14 py-2">
+      <div className="wrap mt-10"><h3 className="text-2xl">Oito frentes de atuação</h3><div className="mt-5 grid gap-3 md:grid-cols-2">{services.map(([name,copy],i)=><details key={name} className="rounded-2xl border bg-surface p-5"><summary className="cursor-pointer font-semibold"><span className="mr-3 text-cyan">0{i+1}</span>{name}</summary><p className="mt-3 text-muted-foreground">{copy}</p></details>)}</div><a className="mt-6 inline-block text-cyan underline" href="#demonstracoes">Experimentar demonstrações</a></div>
+ <div className="reveal mt-14 py-2">
         <Marquee
           items={allSystems}
           render={(s) => (

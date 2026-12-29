@@ -1,12 +1,26 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { whatsappUrl } from "@/lib/contact";
 import { Logo } from "@/components/Logo";
 import { cases } from "@/lib/cases";
 const intro =
-  "Projetos da experiência profissional do responsável técnico da STRATYX. Preservamos a identidade das organizações e indicamos o estágio de cada solução.";
+  "O portfólio inclui projetos e módulos da experiência profissional do responsável técnico da STRATYX. As demonstrações usam dados fictícios e as organizações permanecem anônimas.";
+const demos: Record<string,string> = {mercado:"mercado",fertilizantes:"mercado",ativos:"ti","saude-ti":"ti",automacoes:"fluxos",whatsapp:"fluxos"};
+function Demo({initial="mercado"}:{initial?:string}) {
+ return <iframe title="Simulador de mercado, ativos de TI e automações" loading="lazy" sandbox="allow-scripts" src={"/stratyx-demos.html#"+initial} className="mt-6 w-full rounded-3xl border border-cyan/25" style={{height:"clamp(545px,55vw,610px)"}} />;
+}
+const topics=["Todos","Mercado e agro","Gestão de TI","Automação e IA","ERP e finanças"];
+function topic(id:string){
+ if(["mercado","indicadores","clima","fertilizantes","portos","boletins","series","embarques"].includes(id))return 1;
+ if(["ativos","saude-ti"].includes(id))return 2;
+ if(["automacoes","whatsapp","dados"].includes(id))return 3;
+ return 4;
+}
 export function Results() {
+ const [filter,setFilter]=useState(0);
+ const items=cases.filter(c=>!filter||topic(c.id)===filter);
+
   return (
     <section className="section border-y" id="cases">
       <div className="wrap">
@@ -15,16 +29,21 @@ export function Results() {
           STRATYX <span className="accent">na prática.</span>
         </h2>
         <p className="mt-5 max-w-2xl text-muted-foreground">{intro}</p>
-        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {cases.map((c, i) => (
+        <div id="demonstracoes" className="mt-10"><h3 className="text-2xl">Experimente as soluções</h3>
+ <p className="mt-2 text-muted-foreground">Explore preços, filtre ativos de TI ou simule uma triagem com dados fictícios.</p>
+ <Demo /></div>
+ <div className="mt-10 flex flex-wrap gap-2" aria-label="Filtrar portfólio" role="group">{topics.map((label,i)=><button key={label} type="button" aria-pressed={i===filter} className={i===filter?"rounded-full bg-cyan px-4 py-2 text-sm font-bold text-background":"rounded-full border px-4 py-2 text-sm"} onClick={()=>setFilter(i)}>{label}</button>)}</div>
+ <p className="mt-4 text-sm text-muted-foreground" aria-live="polite">{items.length} de {cases.length} exemplos · Projetos, módulos e demonstrações</p>
+ <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {items.map((c) => (
             <a
               key={c.id}
-              href={"/cases/" + c.id}
+              href={"/cases/" + c.id + "/"}
               className="group flex flex-col rounded-3xl border bg-surface p-7 transition-colors hover:border-cyan"
             >
               <div className="flex justify-between text-sm font-semibold text-cyan">
                 {c.area}
-                <span>0{i + 1}</span>
+                <span>{String(cases.indexOf(c)+1).padStart(2,"0")}</span>
               </div>
               <h3 className="my-5 text-2xl">{c.title}</h3>
               <p className="mb-7 grow text-base text-muted-foreground">{c.pain}</p>
@@ -71,7 +90,8 @@ export function Detail() {
         <h1 className="my-6 text-4xl sm:text-6xl">{c.title}</h1>
         <p className="text-cyan">{c.stage}</p>
         <p className="mt-4 text-sm text-muted-foreground">{intro}</p>
-        <ol className="my-10 grid gap-3 sm:grid-cols-3">
+        {demos[c.id] && <Demo initial={demos[c.id]} />}
+<ol className="my-10 grid gap-3 sm:grid-cols-3">
           {c.steps.map((s, i) => (
             <li key={s} className="rounded-2xl border bg-surface p-6">
               <span className="mb-3 block text-cyan">0{i + 1}</span>
